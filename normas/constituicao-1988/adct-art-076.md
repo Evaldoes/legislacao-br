@@ -4,7 +4,7 @@ norma: constituicao-1988
 artigo: "76"
 rotulo: Art. 76 do ADCT
 fonte: https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm
-capturado_em: 2026-10-22
+capturado_em: 2026-12-08
 revogado: false
 notas:
   - dispositivo: caput
@@ -24,7 +24,7 @@ notas:
   - dispositivo: par-5
     texto: Incluído pela Emenda Constitucional nº 135, de 2024
   - dispositivo: par-6
-    texto: Incluído pela Emenda Constitucional nº 135, de 2024
+    texto: Redação dada pela Emenda Constitucional nº 142, de 2026
 ---
 
 # Art. 76 do ADCT
@@ -53,4 +53,4 @@ A desvinculação de que trata ocaputdeste artigo não opera efeitos sobre recur
 
 ## <a id="par-6"></a>§ 6º
 
-A desvinculação de que trata ocaputdeste artigo não se aplica às receitas destinadas ao fundo criado pelo art. 47 da Lei nº 12.351, de 22 de dezembro de 2010, e aos recursos a que se refere o art. 2º da Lei nº 12.858, de 9 de setembro de 2013.
+A desvinculação de que trata o caput deste artigo não se aplica às receitas destinadas ao fundo criado pelo art. 47 da Lei nº 12.351, de 22 de dezembro de 2010, aos recursos a que se refere o art. 2º da Lei nº 12.858, de 9 de setembro de 2013, e às receitas destinadas aos fundos a que se refere o § 11 do art. 144 da Constituição Federal.
