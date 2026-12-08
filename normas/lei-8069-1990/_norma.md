@@ -8,7 +8,7 @@ apelidos:
   - ECA
   - Lei nº 8.069/1990
 fonte: https://www.planalto.gov.br/ccivil_03/leis/l8069.htm
-capturado_em: 2026-10-26
+capturado_em: 2026-12-08
 artigos:
   principal: 329
 ---

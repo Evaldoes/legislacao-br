@@ -8,7 +8,7 @@ hierarquia:
   capitulo: Capítulo IV – Das Funções Essenciais à Justiça
   secao: Seção I – Do Ministério Público
 fonte: https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm
-capturado_em: 2026-10-22
+capturado_em: 2026-12-08
 revogado: false
 notas:
   - dispositivo: caput
@@ -30,7 +30,7 @@ notas:
   - dispositivo: par-2
     texto: Incluído pela Emenda Constitucional nº 45, de 2004
   - dispositivo: par-2-inc-1
-    texto: Incluído pela Emenda Constitucional nº 45, de 2004
+    texto: Redação dada pela Emenda Constitucional nº 142, de 2026
   - dispositivo: par-2-inc-2
     texto: Incluído pela Emenda Constitucional nº 45, de 2004
   - dispositivo: par-2-inc-3
@@ -91,7 +91,7 @@ Compete ao Conselho Nacional do Ministério Público o controle da atuação adm
 
 ### <a id="par-2-inc-1"></a>Inciso I
 
-zelar pela autonomia funcional e administrativa do Ministério Público, podendo expedir atos regulamentares, no âmbito de sua competência, ou recomendar providências;
+zelar pela autonomia funcional e administrativa do Ministério Público, podendo expedir atos regulamentares, no âmbito de sua competência, ou recomendar providências, vedada a adoção de quaisquer medidas que atentem contra as competências do Congresso Nacional;
 
 ### <a id="par-2-inc-2"></a>Inciso II
 

@@ -8,7 +8,7 @@ hierarquia:
   capitulo: Capítulo III – Do Poder Judiciário
   secao: Seção II – Do Supremo Tribunal Federal
 fonte: https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm
-capturado_em: 2026-10-22
+capturado_em: 2026-12-08
 revogado: false
 notas:
   - dispositivo: caput
@@ -48,7 +48,7 @@ notas:
   - dispositivo: par-4
     texto: Incluído pela Emenda Constitucional nº 45, de 2004
   - dispositivo: par-4-inc-1
-    texto: Incluído pela Emenda Constitucional nº 45, de 2004
+    texto: Redação dada pela Emenda Constitucional nº 142, de 2026
   - dispositivo: par-4-inc-2
     texto: Incluído pela Emenda Constitucional nº 45, de 2004
   - dispositivo: par-4-inc-3
@@ -149,7 +149,7 @@ Compete ao Conselho o controle da atuação administrativa e financeira do Poder
 
 ### <a id="par-4-inc-1"></a>Inciso I
 
-zelar pela autonomia do Poder Judiciário e pelo cumprimento do Estatuto da Magistratura, podendo expedir atos regulamentares, no âmbito de sua competência, ou recomendar providências;
+zelar pela autonomia do Poder Judiciário e pelo cumprimento do Estatuto da Magistratura, podendo expedir atos regulamentares, no âmbito de sua competência, ou recomendar providências, vedada a adoção de quaisquer medidas que atentem contra as competências do Congresso Nacional;
 
 ### <a id="par-4-inc-2"></a>Inciso II
 
