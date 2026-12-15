@@ -8,7 +8,7 @@ hierarquia:
   capitulo: Capítulo III – Da Educação, da Cultura e do Desporto
   secao: Seção I – Da Educação
 fonte: https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm
-capturado_em: 2026-10-22
+capturado_em: 2026-12-15
 revogado: false
 notas:
   - dispositivo: caput
@@ -64,7 +64,7 @@ notas:
   - dispositivo: inc-14
     texto: Incluído pela Emenda Constitucional nº 135, de 2024
   - dispositivo: inc-15
-    texto: Incluído pela Emenda Constitucional nº 135, de 2024
+    texto: Redação dada pela Emenda Constitucional nº 143, de 2026
   - dispositivo: par-1
     texto: Incluído pela Emenda Constitucional nº 108, de 2020
   - dispositivo: par-1-inc-1
@@ -185,7 +185,7 @@ no exercício de 2025, da complementação de que trata o inciso V docaput, até
 
 ## <a id="inc-15"></a>Inciso XV
 
-a partir do exercício de 2026, no mínimo 4% (quatro por cento) dos recursos dos fundos referidos no inciso I docaputdeste artigo serão destinados pelos Estados, pelo Distrito Federal e pelos Municípios à criação de matrículas em tempo integral na educação básica, conforme diretrizes pactuadas entre a União e demais entes da Federação, até o atingimento das metas de educação em tempo integral estabelecidas pelo Plano Nacional de Educação.
+a partir do exercício de 2027, no mínimo 8% (oito por cento) dos recursos dos fundos referidos no inciso I do caput deste artigo serão destinados pelos Estados, pelo Distrito Federal e pelos Municípios à criação de matrículas em tempo integral na educação básica, conforme diretrizes pactuadas entre a União e demais entes da Federação, até o atingimento das metas de educação em tempo integral estabelecidas pelo Plano Nacional de Educação.
 
 ## <a id="par-1"></a>§ 1º
 
